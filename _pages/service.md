@@ -19,9 +19,8 @@ description: University leadership, academic service, and scholarly reviewing.
 </div>
 <h2>Scholarly and professional service</h2>
 <div class="msa-stack">
-<article class="msa-row-feature"><span class="msa-index">2026</span><div><h3>Program Committee Member · ACM COMPASS 2026</h3><p>Participated in peer review for an interdisciplinary ACM conference on computing and sustainable societies.</p></div></article>
-<article class="msa-row-feature"><span class="msa-index">2023–PRESENT</span><div><h3>Reviewer · <em>Computers and Electronics in Agriculture</em></h3><p>Reviewing applied computing and data science scholarship.</p></div></article>
-<article class="msa-row-feature"><span class="msa-index">2025</span><div><h3>Technical Committee Member · ICCAI 2025</h3><p>Contributed to scholarly review and conference technical service.</p></div></article>
+<article class="msa-row-feature"><span class="msa-index">2026</span><div><h3>Program Committee Member · ACM COMPASS 2026</h3><p>Served on the program committee and completed six manuscript reviews for ACM COMPASS 2026.</p></div></article>
+<article class="msa-row-feature"><span class="msa-index">2023–PRESENT</span><div><h3>Reviewer · <em>Computers and Electronics in Agriculture</em></h3><p>Reviewing applied computing and data science scholarship; completed 15 manuscript reviews.</p></div></article>
 </div>
 <h2>Awards and recognition</h2>
 <p><strong>Excellence in Service Award</strong>, Department of Computer Science and Engineering, BRAC University, in both <strong>2025 and 2026</strong>.</p>
